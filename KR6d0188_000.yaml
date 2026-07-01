@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0188/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 教觀綱宗
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1939.xml
+    old_id: T46n1939
+hash: sha256:96557f53d45a2c8c7ab01b1c78e53542c787032bd7f5e2f67a762a86b74c51c7

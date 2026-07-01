@@ -1,0 +1,82 @@
+canonical_identifier: bkk:krp/KR6d0188/v1
+canonical_location: https://kanripo.org/bkk/KR6d0188/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 教觀綱宗
+  identifiers:
+    alt_id:
+    - T46n1939
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1939.xml
+    old_id: T46n1939
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0188_000.yaml, hash: 'sha256:96557f53d45a2c8c7ab01b1c78e53542c787032bd7f5e2f67a762a86b74c51c7'}
+  - {seq: 1, filename: KR6d0188_001.yaml, hash: 'sha256:909c8ab48997aede701f52e3058ca528c2c1daf3cbdd828953b3e7f0711c7212'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0188_001.markers.yaml, hash: 'sha256:004578d1035ea3da152b4148170c5b37f65e5987b2c198a3085c82af7a644d5c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0188_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8452
+  label: 教觀綱宗原名一代時教權實綱要圖。長幅難看。今添四教各十乘觀。改作書冊題名
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0188_T_001-mulu-1
+    span:
+    - body
+    - 514
+    - 514
+  label: 通別五時論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0188_T_001-mulu-2
+    span:
+    - body
+    - 1598
+    - 1598
+  label: 化儀四教說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0188_T_001-mulu-3
+    span:
+    - body
+    - 2481
+    - 2481
+  label: 化法四教說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0188_T_001-mulu-4
+    span:
+    - body
+    - 7841
+    - 7841
+  label: 附轉接同會借說
+  type: mulu
+  level: 1
+hash: sha256:71b1bbd29dff2a45b137e6d343cdc1933617134ec62ac14d5cad8d50fedb2433
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
