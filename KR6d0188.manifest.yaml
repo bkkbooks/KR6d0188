@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0188_000.yaml, hash: 'sha256:96557f53d45a2c8c7ab01b1c78e53542c787032bd7f5e2f67a762a86b74c51c7'}
-  - {seq: 1, filename: KR6d0188_001.yaml, hash: 'sha256:909c8ab48997aede701f52e3058ca528c2c1daf3cbdd828953b3e7f0711c7212'}
+  - {seq: 1, filename: KR6d0188_001.yaml, hash: 'sha256:53209cefd4a1d56016bdfdadbc08507d961293c05b3334f60ba3a8984461fac3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0188_001.markers.yaml, hash: 'sha256:004578d1035ea3da152b4148170c5b37f65e5987b2c198a3085c82af7a644d5c'}
+  - {seq: 0, role: markers, filename: assets/KR6d0188_000.markers.yaml, hash: 'sha256:b5c5084750e35833e403d0d9a63b307fa2771fd9448a3de6608d3774c195e418'}
+  - {seq: 1, role: markers, filename: assets/KR6d0188_001.markers.yaml, hash: 'sha256:18146a001b9634b5743a5ac55c9aab47ddced18d1dcae2d7f5fefac81f19f227'}
 table_of_contents:
 - ref:
     seq: 1
@@ -76,7 +77,4 @@ table_of_contents:
   label: 附轉接同會借說
   type: mulu
   level: 1
-hash: sha256:71b1bbd29dff2a45b137e6d343cdc1933617134ec62ac14d5cad8d50fedb2433
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3e7fc36ec115ffe68a004400281be12705b80293e46895b2dff5623aa4f027a4
